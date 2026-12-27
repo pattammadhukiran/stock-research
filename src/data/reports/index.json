@@ -1,0 +1,8 @@
+{
+  "_readme": "Maps NSE symbol (upper case, no .NS) to a report file in this folder. Drop the JSON file in with this exact name and it loads on the next build.",
+  "stocks": [
+    { "symbol": "PARADEEP", "file": "paradeep.json", "name": "Paradeep Phosphates Ltd", "sector": "Fertilisers" },
+    { "symbol": "COHANCE", "file": "cohance.json", "name": "Cohance Lifesciences Ltd", "sector": "Pharmaceuticals (CDMO and APIs)" },
+    { "symbol": "HDFCBANK", "file": "hdfcbank.json", "name": "HDFC Bank Ltd", "sector": "Banks" }
+  ]
+}

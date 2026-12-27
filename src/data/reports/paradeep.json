@@ -1,0 +1,1924 @@
+{
+  "schema_version": "1.2",
+  "prompt_version": "1.2",
+  "generated_at": "2026-12-27",
+  "company": {
+    "name": "Paradeep Phosphates Ltd",
+    "ticker": "PARADEEP.NS",
+    "sector": "Fertilisers (phosphatic and nitrogenous)",
+    "as_of": "2026-12-27"
+  },
+  "market_data": {
+    "price": 144.92,
+    "market_cap_cr": null,
+    "pe": null,
+    "year_high": 170.5,
+    "year_low": 99.7,
+    "change_pct": -1.55,
+    "currency": "INR",
+    "as_of": "2026-12-24",
+    "price_basis": "last close",
+    "source_ids": [
+      "mkt"
+    ],
+    "tag": "from_news",
+    "notes": [
+      {
+        "text": "Last close INR 144.92 on 24 Dec 2026; markets were shut 25 Dec (holiday) and 26-27 Dec (weekend). Feed last traded price was INR 145.17.",
+        "source_ids": [
+          "mkt"
+        ],
+        "tag": "from_news",
+        "period": "2026-12-24",
+        "as_of": "2026-12-24",
+        "id": "mkt.note.1"
+      },
+      {
+        "text": "The quote feed returns no P/E, EPS or market cap, so those fields are null; computed values are in sections.financials.valuation.",
+        "source_ids": [
+          "mkt"
+        ],
+        "tag": "from_news",
+        "period": "2026-12-24",
+        "as_of": "2026-12-24",
+        "id": "mkt.note.2"
+      },
+      {
+        "text": "The 52-week high of INR 170.50 dates from 30 Dec 2025 and leaves the 52-week window within days.",
+        "source_ids": [
+          "mkt"
+        ],
+        "tag": "from_news",
+        "period": "52 weeks to 2026-12-24",
+        "as_of": "2026-12-24",
+        "id": "mkt.note.3"
+      }
+    ]
+  },
+  "valuation": {
+    "price": 144.92,
+    "eps_ttm": 8.19,
+    "eps_basis": "consolidated basic",
+    "pe": 17.7,
+    "shares_cr": 103.9,
+    "market_cap_cr": 15057,
+    "book_value_cr": 6782.7,
+    "pb": 2.2,
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "mkt",
+      "news_fpj",
+      "agg_screener",
+      "ar26"
+    ],
+    "tag": "estimate"
+  },
+  "summary": {
+    "one_line_thesis": {
+      "text": "A scaled, partly integrated DAP/NPK and urea maker whose volumes grew after the Mangalore merger, but whose Q2 FY27 profit, debt and receivables show heavy exposure to subsidy timing, monsoon and sulphur.",
+      "source_ids": [
+        "ar26",
+        "news_fpj",
+        "cc_q2fy27",
+        "news_pres_q2"
+      ],
+      "tag": "estimate",
+      "period": "FY26 to Q2 FY27",
+      "as_of": "2026-11-03",
+      "id": "sum.thesis"
+    },
+    "key_numbers": [
+      {
+        "label": "Last close",
+        "value": 144.92,
+        "unit": "INR",
+        "period": "2026-12-24",
+        "tag": "from_news",
+        "source_ids": [
+          "mkt"
+        ],
+        "id": "kn.last_close.2026_12_24",
+        "highlight": false
+      },
+      {
+        "label": "Revenue from operations, consolidated",
+        "value": 21826.3,
+        "unit": "INR crore",
+        "period": "FY26",
+        "tag": "from_filing",
+        "source_ids": [
+          "ar26"
+        ],
+        "id": "kn.revenue_from_operations_consolidated.fy26",
+        "highlight": false
+      },
+      {
+        "label": "EBITDA, company-reported",
+        "value": 2259.4,
+        "unit": "INR crore",
+        "period": "FY26",
+        "tag": "from_filing",
+        "source_ids": [
+          "ar26"
+        ],
+        "id": "kn.ebitda_company_reported.fy26",
+        "highlight": false
+      },
+      {
+        "label": "PAT, consolidated",
+        "value": 996.8,
+        "unit": "INR crore",
+        "period": "FY26",
+        "tag": "from_filing",
+        "source_ids": [
+          "ar26"
+        ],
+        "id": "kn.pat_consolidated.fy26",
+        "highlight": false
+      },
+      {
+        "label": "Revenue from operations, consolidated",
+        "value": 7364.06,
+        "unit": "INR crore",
+        "period": "Q2 FY27",
+        "tag": "from_news",
+        "source_ids": [
+          "news_fpj"
+        ],
+        "id": "kn.revenue_from_operations_consolidated.q2_fy27",
+        "highlight": true
+      },
+      {
+        "label": "EBITDA, company-reported (includes other income)",
+        "value": 431,
+        "unit": "INR crore",
+        "period": "Q2 FY27",
+        "tag": "from_filing",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "id": "kn.ebitda_company_reported_includes.q2_fy27",
+        "highlight": false
+      },
+      {
+        "label": "EBITDA, computed (revenue - operating expenses, excl. other income)",
+        "value": 413,
+        "unit": "INR crore",
+        "period": "Q2 FY27",
+        "tag": "from_aggregator",
+        "source_ids": [
+          "agg_screener",
+          "agg_sovrenn"
+        ],
+        "id": "kn.ebitda_computed_revenue_operating.q2_fy27",
+        "highlight": false
+      },
+      {
+        "label": "PAT, consolidated",
+        "value": 121.01,
+        "unit": "INR crore",
+        "period": "Q2 FY27",
+        "tag": "from_news",
+        "source_ids": [
+          "news_fpj",
+          "news_icn"
+        ],
+        "id": "kn.pat_consolidated.q2_fy27",
+        "highlight": true
+      },
+      {
+        "label": "PAT, consolidated",
+        "value": 513.55,
+        "unit": "INR crore",
+        "period": "H1 FY27",
+        "tag": "from_news",
+        "source_ids": [
+          "news_fpj"
+        ],
+        "id": "kn.pat_consolidated.h1_fy27",
+        "highlight": false
+      },
+      {
+        "label": "EBITDA per tonne, company basis",
+        "value": 5866,
+        "unit": "INR/tonne",
+        "period": "H1 FY27",
+        "tag": "from_filing",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "id": "kn.ebitda_per_tonne_company.h1_fy27",
+        "highlight": true
+      },
+      {
+        "label": "Fertiliser sales volume",
+        "value": 1014488,
+        "unit": "tonnes",
+        "period": "Q2 FY27",
+        "tag": "from_news",
+        "source_ids": [
+          "news_pres_q2"
+        ],
+        "id": "kn.fertiliser_sales_volume.q2_fy27",
+        "highlight": false
+      },
+      {
+        "label": "Total debt",
+        "value": 9847.2,
+        "unit": "INR crore",
+        "period": "30 Sep 2026",
+        "tag": "from_news",
+        "source_ids": [
+          "news_pres_q2"
+        ],
+        "id": "kn.total_debt.30_sep_2026",
+        "highlight": false
+      },
+      {
+        "label": "Net debt",
+        "value": 9366.1,
+        "unit": "INR crore",
+        "period": "30 Sep 2026",
+        "tag": "from_news",
+        "source_ids": [
+          "news_pres_q2"
+        ],
+        "id": "kn.net_debt.30_sep_2026",
+        "highlight": true
+      },
+      {
+        "label": "Subsidy receivable (approx.)",
+        "value": 6700,
+        "unit": "INR crore",
+        "period": "30 Sep 2026",
+        "tag": "from_filing",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "id": "kn.subsidy_receivable_approx.30_sep_2026",
+        "highlight": true
+      },
+      {
+        "label": "ROE",
+        "value": 15.75,
+        "unit": "%",
+        "period": "FY26",
+        "tag": "from_filing",
+        "source_ids": [
+          "ar26"
+        ],
+        "id": "kn.roe.fy26",
+        "highlight": true
+      },
+      {
+        "label": "ROCE",
+        "value": 13.6,
+        "unit": "%",
+        "period": "FY26",
+        "tag": "from_filing",
+        "source_ids": [
+          "ar26"
+        ],
+        "id": "kn.roce.fy26",
+        "highlight": false
+      },
+      {
+        "label": "P/E on TTM consolidated basic EPS INR 8.19",
+        "value": 17.7,
+        "unit": "x",
+        "period": "last close 2026-12-24 / TTM Sep 2026",
+        "tag": "estimate",
+        "source_ids": [
+          "mkt",
+          "news_fpj",
+          "agg_screener"
+        ],
+        "id": "kn.p_e_on_ttm.last_close_2026_12_24_ttm",
+        "highlight": false
+      },
+      {
+        "label": "Promoter holding",
+        "value": 57.85,
+        "unit": "%",
+        "period": "Sep 2026",
+        "tag": "from_aggregator",
+        "source_ids": [
+          "agg_screener"
+        ],
+        "id": "kn.promoter_holding.sep_2026",
+        "highlight": false
+      }
+    ],
+    "top_risks": [
+      {
+        "text": "Subsidy dependence: about INR 6,700 crore of INR 7,485 crore trade receivables at 30 Sep 2026 was government subsidy, so payment delays raise working-capital debt.",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "tag": "from_filing",
+        "period": "30 Sep 2026",
+        "as_of": "2026-11-03",
+        "id": "sum.risk.1"
+      },
+      {
+        "text": "Input-cost swings: management cited sulphur volatility and rising input costs for the Q2 FY27 profit fall, alongside an INR 59.98 crore inventory write-down.",
+        "source_ids": [
+          "cc_q2fy27",
+          "news_fpj"
+        ],
+        "tag": "from_filing",
+        "period": "Q2 FY27",
+        "as_of": "2026-11-03",
+        "id": "sum.risk.2"
+      },
+      {
+        "text": "Higher leverage: total debt INR 9,847 crore at Sep 2026 vs INR 6,872 crore at Mar 2026; net debt to equity 1.31x vs 0.95x (Q2 presentation summary).",
+        "source_ids": [
+          "news_pres_q2"
+        ],
+        "tag": "from_news",
+        "period": "30 Sep 2026 vs 31 Mar 2026",
+        "as_of": "2026-11-02",
+        "id": "sum.risk.3"
+      }
+    ],
+    "what_would_change_the_thesis": [
+      {
+        "text": "Debt back near the FY26 level by Mar 2027, as the CFO indicated, would ease the leverage concern; a miss would deepen it.",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "tag": "estimate",
+        "period": "FY27",
+        "as_of": "2026-11-03",
+        "id": "sum.change.1"
+      },
+      {
+        "text": "H2 FY27 EBITDA per tonne inside or outside the INR 4,500-5,000 range management gave would confirm or undercut the margin outlook.",
+        "source_ids": [
+          "cc_q2fy27"
+        ],
+        "tag": "estimate",
+        "period": "H2 FY27",
+        "as_of": "2026-11-03",
+        "id": "sum.change.2"
+      },
+      {
+        "text": "On-time commissioning of phosphoric acid Phase 1 (0.5 to 0.7 MMTPA, targeted Q1 FY28) would raise integration; delay adds execution risk.",
+        "source_ids": [
+          "cc_q2fy27",
+          "news_icn"
+        ],
+        "tag": "estimate",
+        "period": "Q1 FY28",
+        "as_of": "2026-11-03",
+        "id": "sum.change.3"
+      }
+    ]
+  },
+  "sections": {
+    "financials": {
+      "revenue_profit_trend": [
+        {
+          "text": "Consolidated revenue rose from INR 11,575 crore (FY24) to INR 16,959 crore (FY25) and INR 21,826 crore (FY26).",
+          "source_ids": [
+            "agg_screener",
+            "ar26"
+          ],
+          "tag": "from_aggregator",
+          "period": "FY24-FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.revenue_profit_trend.1"
+        },
+        {
+          "text": "FY26 revenue from operations grew 28.7% to INR 21,826.3 crore; PAT was INR 996.8 crore and EPS INR 9.61.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.revenue_profit_trend.2"
+        },
+        {
+          "text": "Q2 FY27 revenue INR 7,364.06 crore, up 7.2%; PAT INR 121.01 crore vs INR 341.94 crore; basic EPS INR 1.16 vs INR 3.30.",
+          "source_ids": [
+            "news_fpj"
+          ],
+          "tag": "from_news",
+          "period": "Q2 FY27 vs Q2 FY26",
+          "as_of": "2026-10-29",
+          "id": "fin.revenue_profit_trend.3"
+        },
+        {
+          "text": "H1 FY27 revenue INR 13,488.31 crore vs INR 11,375.70 crore (up 18.6%); PAT INR 513.55 crore vs INR 658.69 crore (down 22%).",
+          "source_ids": [
+            "news_fpj"
+          ],
+          "tag": "from_news",
+          "period": "H1 FY27 vs H1 FY26",
+          "as_of": "2026-10-29",
+          "id": "fin.revenue_profit_trend.4"
+        },
+        {
+          "text": "Q1 FY27 PAT of INR 392.55 crore included a INR 21.80 crore exceptional item from reassessing Labour Code liabilities.",
+          "source_ids": [
+            "news_fpj"
+          ],
+          "tag": "from_news",
+          "period": "Q1 FY27",
+          "as_of": "2026-10-29",
+          "id": "fin.revenue_profit_trend.5"
+        },
+        {
+          "text": "TTM revenue to Sep 2026 is INR 23,939 crore and TTM PAT INR 851 crore, down 17% from FY26 (aggregator, consolidated).",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "TTM Sep 2026",
+          "as_of": "2026-12-27",
+          "id": "fin.revenue_profit_trend.6"
+        }
+      ],
+      "margins": [
+        {
+          "text": "FY26 company-reported EBITDA INR 2,259.4 crore, about a 10.35% margin.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.margins.1"
+        },
+        {
+          "text": "Company-reported Q2 FY27 EBITDA INR 431 crore (5.85% margin) equals computed EBITDA INR 413 crore plus other income about INR 18 crore.",
+          "source_ids": [
+            "cc_q2fy27",
+            "agg_screener",
+            "news_fpj"
+          ],
+          "tag": "estimate",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "fin.margins.2"
+        },
+        {
+          "text": "Same basis gap in Q1 FY27: company EBITDA INR 741.8 crore vs computed INR 720 crore plus other income INR 22 crore.",
+          "source_ids": [
+            "pres_q1fy27",
+            "agg_sovrenn"
+          ],
+          "tag": "estimate",
+          "period": "Q1 FY27",
+          "as_of": "2026-07-30",
+          "id": "fin.margins.3"
+        },
+        {
+          "text": "EBITDA per tonne (company basis) INR 5,866 in H1 FY27 vs INR 5,719 a year earlier; Q2 alone about INR 4,250 per the CFO.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "H1 FY27, Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "fin.margins.4"
+        },
+        {
+          "text": "Management gave H2 FY27 EBITDA per tonne of INR 4,500-5,000, saying it does not usually give guidance.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "H2 FY27",
+          "as_of": "2026-11-03",
+          "id": "fin.margins.5"
+        },
+        {
+          "text": "Computed EBITDA margin (excl. other income) ranged 6% to 13% over the last 13 quarters; chart uses this basis.",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "estimate",
+          "period": "Q2 FY24-Q2 FY27",
+          "as_of": "2026-12-27",
+          "id": "fin.margins.6"
+        }
+      ],
+      "returns_roe_roce": [
+        {
+          "text": "FY26 ROE 15.75% and ROCE 13.60%, as reported in the annual report.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.returns_roe_roce.1"
+        },
+        {
+          "text": "The aggregator shows ROE 16.2% and ROCE 15.4% on its own basis; the annual report figures are used.",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "FY26",
+          "as_of": "2026-12-27",
+          "id": "fin.returns_roe_roce.2"
+        }
+      ],
+      "debt_and_cash_flow": [
+        {
+          "text": "Total debt INR 9,847.2 crore at 30 Sep 2026 (short-term INR 8,849.2 crore), cash INR 481.2 crore, net debt INR 9,366.1 crore.",
+          "source_ids": [
+            "news_pres_q2"
+          ],
+          "tag": "from_news",
+          "period": "30 Sep 2026",
+          "as_of": "2026-11-02",
+          "id": "fin.debt_and_cash_flow.1"
+        },
+        {
+          "text": "Net debt to TTM computed EBITDA about 4.6x at Sep 2026 (INR 9,366 / 2,049 crore); seasonal subsidy receivables inflate the September figure.",
+          "source_ids": [
+            "news_pres_q2",
+            "agg_screener"
+          ],
+          "tag": "estimate",
+          "period": "TTM Sep 2026",
+          "as_of": "2026-12-27",
+          "id": "fin.debt_and_cash_flow.2"
+        },
+        {
+          "text": "FY26 debt-to-equity 1.01x vs 0.86x in FY25; current ratio about 1.15.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.debt_and_cash_flow.3"
+        },
+        {
+          "text": "FY26 operating cash flow was negative INR 1,012 crore vs positive INR 1,648 crore in FY25 (aggregator).",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "FY26 vs FY25",
+          "as_of": "2026-12-27",
+          "id": "fin.debt_and_cash_flow.4"
+        },
+        {
+          "text": "The annual report links weak FY26 operating cash flow to holding about 30 extra days of raw-material inventory.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "fin.debt_and_cash_flow.5"
+        },
+        {
+          "text": "The CFO said debt would fall to a little above last year's level, without a figure.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "FY27",
+          "as_of": "2026-11-03",
+          "id": "fin.debt_and_cash_flow.6"
+        },
+        {
+          "text": "ICRA upgraded long-term facilities to AA- (Stable) and short-term to A1+ in January 2026, citing scale after the Mangalore merger.",
+          "source_ids": [
+            "icra_jan26"
+          ],
+          "tag": "from_news",
+          "period": "Jan 2026",
+          "as_of": "2026-01-27",
+          "id": "fin.debt_and_cash_flow.7"
+        },
+        {
+          "text": "Data not available: H1 FY27 cash flow statement",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "fin.debt_and_cash_flow.8"
+        }
+      ],
+      "working_capital_inventory": [
+        {
+          "text": "Trade receivables INR 7,485 crore at 30 Sep 2026, including about INR 6,700 crore subsidy: INR 3,000 crore billed and INR 3,700 crore in channel.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "30 Sep 2026",
+          "as_of": "2026-11-03",
+          "id": "fin.working_capital_inventory.1"
+        },
+        {
+          "text": "Subsidy is about 90% of trade receivables at Sep 2026 (INR 6,700 / 7,485 crore).",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "estimate",
+          "period": "30 Sep 2026",
+          "as_of": "2026-11-03",
+          "id": "fin.working_capital_inventory.2"
+        },
+        {
+          "text": "Receivable days rose to 83 in H1 FY27 from 66 in FY26 (Q2 presentation summary).",
+          "source_ids": [
+            "news_pres_q2"
+          ],
+          "tag": "from_news",
+          "period": "H1 FY27",
+          "as_of": "2026-11-02",
+          "id": "fin.working_capital_inventory.3"
+        },
+        {
+          "text": "Inventory days 105 in FY26 vs 78 in FY25; cash conversion cycle 115 days vs 74 (aggregator).",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "FY26 vs FY25",
+          "as_of": "2026-12-27",
+          "id": "fin.working_capital_inventory.4"
+        },
+        {
+          "text": "Point-of-sale stock at 30 Sep 2026 about 9 lakh tonnes, including about 6.5 lakh tonnes phosphatic, vs about 8 lakh tonnes a year earlier.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "30 Sep 2026",
+          "as_of": "2026-11-03",
+          "id": "fin.working_capital_inventory.5"
+        },
+        {
+          "text": "Q2 FY27 carried an INR 59.98 crore inventory write-down to net realisable value, booked before Rabi NBS rates were declared.",
+          "source_ids": [
+            "news_fpj",
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "fin.working_capital_inventory.6"
+        }
+      ],
+      "valuation": [
+        {
+          "text": "Last close INR 144.92 on 24 Dec 2026, down 1.55% on the day; 52-week range INR 99.70 to INR 170.50.",
+          "source_ids": [
+            "mkt"
+          ],
+          "tag": "from_news",
+          "period": "2026-12-24",
+          "as_of": "2026-12-24",
+          "id": "fin.valuation.1"
+        },
+        {
+          "text": "Market cap about INR 15,057 crore: last close x 103.9 crore shares (equity capital INR 1,039 crore at INR 10 face value, Sep 2026).",
+          "source_ids": [
+            "mkt",
+            "agg_screener"
+          ],
+          "tag": "estimate",
+          "period": "2026-12-24",
+          "as_of": "2026-12-24",
+          "id": "fin.valuation.2"
+        },
+        {
+          "text": "P/E about 17.7x on TTM consolidated basic EPS INR 8.19 (last four quarters), and 15.1x on FY26 EPS INR 9.61. Quote has no P/E, so the 10% check is skipped.",
+          "source_ids": [
+            "mkt",
+            "news_fpj",
+            "agg_screener",
+            "ar26"
+          ],
+          "tag": "estimate",
+          "period": "TTM Sep 2026",
+          "as_of": "2026-12-24",
+          "id": "fin.valuation.3"
+        },
+        {
+          "text": "P/B about 2.2x on Mar 2026 net worth INR 6,782.7 crore (about INR 65 book value per share).",
+          "source_ids": [
+            "ar26",
+            "mkt"
+          ],
+          "tag": "estimate",
+          "period": "31 Mar 2026 book",
+          "as_of": "2026-12-24",
+          "id": "fin.valuation.4"
+        },
+        {
+          "text": "EV/EBITDA about 11.9x: market cap INR 15,057 crore plus Sep 2026 net debt INR 9,366 crore, over TTM computed EBITDA INR 2,049 crore.",
+          "source_ids": [
+            "mkt",
+            "news_pres_q2",
+            "agg_screener"
+          ],
+          "tag": "estimate",
+          "period": "TTM Sep 2026",
+          "as_of": "2026-12-24",
+          "id": "fin.valuation.5"
+        },
+        {
+          "text": "On 14 Dec 2026 the stock rose 7.65% to INR 148.45 on about 63.7 times average volume; the report gave no reason.",
+          "source_ids": [
+            "news_5paisa"
+          ],
+          "tag": "from_news",
+          "period": "2026-12-14",
+          "as_of": "2026-12-14",
+          "id": "fin.valuation.6"
+        }
+      ],
+      "shareholding": [
+        {
+          "text": "Promoters held 57.85% at Sep 2026, up from 56.04% at Jun 2025.",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "Sep 2026",
+          "as_of": "2026-12-27",
+          "id": "fin.shareholding.1"
+        },
+        {
+          "text": "FII holding fell from 15.01% (Sep 2025) to 4.79% (Sep 2026); DII rose from 13.25% (Dec 2025) to 20.25%.",
+          "source_ids": [
+            "agg_screener"
+          ],
+          "tag": "from_aggregator",
+          "period": "Sep 2025-Sep 2026",
+          "as_of": "2026-12-27",
+          "id": "fin.shareholding.2"
+        },
+        {
+          "text": "ICRA describes the promoter, Zuari Maroc Phosphates, as a joint venture of Zuari Agro Chemicals and OCP Morocco.",
+          "source_ids": [
+            "icra_jan26"
+          ],
+          "tag": "from_news",
+          "period": null,
+          "as_of": "2026-01-27",
+          "id": "fin.shareholding.3"
+        },
+        {
+          "text": "Data not available: promoter pledge level",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "fin.shareholding.4"
+        },
+        {
+          "text": "Data not available: individual stakes of OCP and the Zuari/Adventz group",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "fin.shareholding.5"
+        }
+      ]
+    },
+    "business_story": {
+      "what_the_company_does": [
+        {
+          "text": "Integrated fertiliser maker in the phosphatic value chain: makes, trades and markets DAP, NPK, urea and other crop nutrients.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": null,
+          "as_of": "2026-08-25",
+          "id": "biz.what_the_company_does.1"
+        },
+        {
+          "text": "Three plants: Paradeep, Odisha (1.8 MMTPA; phosphoric acid 0.5, sulphuric acid 2.0 MMTPA), Goa (1.2 MMTPA) and Mangalore, Karnataka (0.7 MMTPA).",
+          "source_ids": [
+            "ar26",
+            "pres_q1fy27"
+          ],
+          "tag": "from_filing",
+          "period": "FY27",
+          "as_of": "2026-07-30",
+          "id": "biz.what_the_company_does.2"
+        },
+        {
+          "text": "FY26 production 3.67 MMT at nearly 100% utilisation; sales 4.2 MMT, including NPK/TSP about 2.46 MMT, DAP about 0.76 MMT and urea about 0.84 MMT.",
+          "source_ids": [
+            "ar26",
+            "pres_q1fy27"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "biz.what_the_company_does.3"
+        },
+        {
+          "text": "Q2 FY27 sales 1.01 MMT, down 25.1%; traded 0.38 MMT, up 12.7%; production 0.58 MMT, down 42.2%.",
+          "source_ids": [
+            "news_pres_q2"
+          ],
+          "tag": "from_news",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-02",
+          "id": "biz.what_the_company_does.4"
+        },
+        {
+          "text": "Manufactured sales about 0.63 MMT in Q2 FY27, computed as total 1,014,488 t less traded 380,777 t.",
+          "source_ids": [
+            "news_pres_q2"
+          ],
+          "tag": "estimate",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-02",
+          "id": "biz.what_the_company_does.5"
+        },
+        {
+          "text": "Brands include Jai Kisaan Navratna and Jai Kisaan Mangala; reach of 18 states, 6,000+ channel partners and 1 lakh+ retailers.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "biz.what_the_company_does.6"
+        }
+      ],
+      "industry_and_demand_drivers": [
+        {
+          "text": "Management cited a rainfall deficit of about 13% and H1 FY27 sales down about 10% from monsoon effects.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "H1 FY27",
+          "as_of": "2026-11-03",
+          "id": "biz.industry_and_demand_drivers.1"
+        },
+        {
+          "text": "Industry Rabi opening stock was cited at about 4.4 MMT NPK (up 29%) and 2.3 MMT DAP (up 20%); other figures in the same call differ.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Rabi 2026-27",
+          "as_of": "2026-11-03",
+          "id": "biz.industry_and_demand_drivers.2"
+        },
+        {
+          "text": "The annual report lists volatile rock phosphate, phosphoric acid, ammonia and sulphur prices, import dependence and weather as headwinds.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "biz.industry_and_demand_drivers.3"
+        },
+        {
+          "text": "Q1 FY27 presentation cited Middle East disruption, sulphur and ammonia availability issues, and longer rock and acid lead times.",
+          "source_ids": [
+            "pres_q1fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Q1 FY27",
+          "as_of": "2026-07-30",
+          "id": "biz.industry_and_demand_drivers.4"
+        },
+        {
+          "text": "Data not available: raw-material import share by input (rock, phosphoric acid, ammonia, sulphur)",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "biz.industry_and_demand_drivers.5"
+        }
+      ],
+      "policy_and_regulatory_triggers": [
+        {
+          "text": "Cabinet approved Rabi 2026-27 NBS on 11 Nov 2026: about INR 62,370 crore for 1 Oct 2026-31 Mar 2027, vs INR 37,952 crore for Rabi 2025-26.",
+          "source_ids": [
+            "gov_nbs_rabi27"
+          ],
+          "tag": "from_news",
+          "period": "Rabi 2026-27",
+          "as_of": "2026-11-11",
+          "id": "biz.policy_and_regulatory_triggers.1"
+        },
+        {
+          "text": "DAP retail price kept at INR 1,350 per 50-kg bag.",
+          "source_ids": [
+            "news_agro",
+            "cc_q2fy27"
+          ],
+          "tag": "from_news",
+          "period": "Rabi 2026-27",
+          "as_of": "2026-11-12",
+          "id": "biz.policy_and_regulatory_triggers.2"
+        },
+        {
+          "text": "A sulphur package reimburses domestic makers 20% of actual sulphur and sulphuric acid procurement cost, subject to a floor price (secondary report).",
+          "source_ids": [
+            "news_drishti"
+          ],
+          "tag": "from_news",
+          "period": "Rabi 2026-27",
+          "as_of": "2026-11-14",
+          "id": "biz.policy_and_regulatory_triggers.3"
+        },
+        {
+          "text": "Q2 FY27 results used Kharif NBS rates because Rabi rates were not yet declared; the sulphur subsidy was excluded pending Cabinet approval.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "biz.policy_and_regulatory_triggers.4"
+        },
+        {
+          "text": "Urea sits outside NBS under a separate price-controlled regime.",
+          "source_ids": [
+            "news_drishti"
+          ],
+          "tag": "from_news",
+          "period": null,
+          "as_of": "2026-11-14",
+          "id": "biz.policy_and_regulatory_triggers.5"
+        },
+        {
+          "text": "Data not available: per-kg N, P, K, S subsidy rates for Rabi 2026-27",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "biz.policy_and_regulatory_triggers.6"
+        }
+      ],
+      "market_share_and_moat": [
+        {
+          "text": "Management said its farmer-level phosphatic market share rose about 1 percentage point.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "H1 FY27",
+          "as_of": "2026-11-03",
+          "id": "biz.market_share_and_moat.1"
+        },
+        {
+          "text": "ICRA calls it among India's largest DAP/NPK producers, with a leading share in Odisha, West Bengal and Bihar and long-term rock supply from OCP.",
+          "source_ids": [
+            "icra_jan26"
+          ],
+          "tag": "from_news",
+          "period": null,
+          "as_of": "2026-01-27",
+          "id": "biz.market_share_and_moat.2"
+        },
+        {
+          "text": "Partial backward integration: own phosphoric acid (0.5 MMTPA) and sulphuric acid at Paradeep and Mangalore; FY26 phosphoric acid output 0.5 MMT.",
+          "source_ids": [
+            "ar26"
+          ],
+          "tag": "from_filing",
+          "period": "FY26",
+          "as_of": "2026-08-25",
+          "id": "biz.market_share_and_moat.3"
+        },
+        {
+          "text": "Data not available: national market share figure",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "biz.market_share_and_moat.4"
+        }
+      ],
+      "government_dependence": [
+        {
+          "text": "P&K economics depend on NBS rates set by the government each season.",
+          "source_ids": [
+            "gov_nbs_rabi27",
+            "ar26"
+          ],
+          "tag": "from_news",
+          "period": null,
+          "as_of": "2026-11-11",
+          "id": "biz.government_dependence.1"
+        },
+        {
+          "text": "Subsidy is paid after point-of-sale sales; management cited 60-70 days from sale to collection.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "biz.government_dependence.2"
+        },
+        {
+          "text": "Management said INR 2,750 crore subsidy was received in Q2 and about INR 1,200 crore in October 2026.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "from_filing",
+          "period": "Q2 FY27, Oct 2026",
+          "as_of": "2026-11-03",
+          "id": "biz.government_dependence.3"
+        }
+      ],
+      "competition": [
+        {
+          "text": "Data not available: named competitors and their capacities or shares",
+          "source_ids": [],
+          "tag": "data_not_available",
+          "period": null,
+          "as_of": "2026-12-27",
+          "id": "biz.competition.1"
+        },
+        {
+          "text": "Imported fertiliser competes with domestic output; the company itself traded 0.38 MMT in Q2 FY27, including about 1.69 lakh tonnes of imported DAP.",
+          "source_ids": [
+            "news_pres_q2",
+            "cc_q2fy27"
+          ],
+          "tag": "estimate",
+          "period": "Q2 FY27",
+          "as_of": "2026-11-03",
+          "id": "biz.competition.2"
+        }
+      ]
+    },
+    "catalysts_and_risks": {
+      "catalysts": [
+        {
+          "claim": {
+            "text": "Rabi NBS approved on 11 Nov 2026 may let part of the INR 59.98 crore Q2 write-down reverse; unconfirmed until Q3 results.",
+            "source_ids": [
+              "gov_nbs_rabi27",
+              "news_fpj"
+            ],
+            "tag": "not_verified",
+            "period": "Q3 FY27",
+            "as_of": "2026-12-27",
+            "id": "cat.1"
+          },
+          "timeline": "Q3 FY27 results",
+          "impact": "low"
+        },
+        {
+          "claim": {
+            "text": "Sulphur package, excluded from Q2 numbers, could lower net sulphur cost if it applies to the company (impact is my estimate).",
+            "source_ids": [
+              "news_drishti",
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "cat.2"
+          },
+          "timeline": "H2 FY27",
+          "impact": "medium"
+        },
+        {
+          "claim": {
+            "text": "Phosphoric acid Phase 1 (0.5 to 0.7 MMTPA) targeted for Q1 FY28, raising captive acid supply.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "from_filing",
+            "period": "Q1 FY28",
+            "as_of": "2026-11-03",
+            "id": "cat.3"
+          },
+          "timeline": "Q1 FY28",
+          "impact": "medium"
+        },
+        {
+          "claim": {
+            "text": "Capacity target of 5.0 MMTPA by FY2028-29 under the expansion programme.",
+            "source_ids": [
+              "ar26"
+            ],
+            "tag": "from_filing",
+            "period": "FY2028-29",
+            "as_of": "2026-08-25",
+            "id": "cat.4"
+          },
+          "timeline": "FY2028-29",
+          "impact": "high"
+        },
+        {
+          "claim": {
+            "text": "Management said international sulphur prices had corrected by over USD 200 per tonne and ammonia had softened.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "from_filing",
+            "period": "Nov 2026",
+            "as_of": "2026-11-03",
+            "id": "cat.5"
+          },
+          "timeline": "Q3-Q4 FY27",
+          "impact": "medium"
+        }
+      ],
+      "risks": [
+        {
+          "claim": {
+            "text": "Slow subsidy payments would keep receivables and short-term debt high; basis: 90% of receivables is subsidy.",
+            "source_ids": [
+              "cc_q2fy27",
+              "news_pres_q2"
+            ],
+            "tag": "estimate",
+            "period": "FY27",
+            "as_of": "2026-12-27",
+            "id": "risk.1"
+          },
+          "likelihood": "medium",
+          "impact": "high"
+        },
+        {
+          "claim": {
+            "text": "Sulphur, ammonia or phosphoric acid price spikes would squeeze margins; basis: Q2 FY27 margin fell to 5.85% on input costs.",
+            "source_ids": [
+              "cc_q2fy27",
+              "ar26"
+            ],
+            "tag": "estimate",
+            "period": "FY27",
+            "as_of": "2026-12-27",
+            "id": "risk.2"
+          },
+          "likelihood": "medium",
+          "impact": "high"
+        },
+        {
+          "claim": {
+            "text": "High industry channel stock could slow Rabi sales and collections; basis: opening stocks cited 20-29% higher.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "Rabi 2026-27",
+            "as_of": "2026-12-27",
+            "id": "risk.3"
+          },
+          "likelihood": "medium",
+          "impact": "medium"
+        },
+        {
+          "claim": {
+            "text": "Capex execution risk on the FY2027-FY2030 programme, flagged by ICRA, with funding planned at 70% debt.",
+            "source_ids": [
+              "icra_jan26"
+            ],
+            "tag": "from_news",
+            "period": "FY2027-FY2030",
+            "as_of": "2026-01-27",
+            "id": "risk.4"
+          },
+          "likelihood": "medium",
+          "impact": "medium"
+        },
+        {
+          "claim": {
+            "text": "A weak monsoon cuts demand; basis: Q2 FY27 volume fell 25% with a cited 13% rainfall deficit.",
+            "source_ids": [
+              "cc_q2fy27",
+              "news_pres_q2"
+            ],
+            "tag": "estimate",
+            "period": "Q2 FY27",
+            "as_of": "2026-12-27",
+            "id": "risk.5"
+          },
+          "likelihood": "medium",
+          "impact": "medium"
+        }
+      ]
+    },
+    "scenarios": {
+      "bull": {
+        "narrative": {
+          "text": "Illustrative: input costs ease, subsidies arrive on time and the acid expansion runs on schedule, so margins recover and debt falls.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "estimate",
+          "period": "FY27-FY28",
+          "as_of": "2026-12-27",
+          "id": "scn.bull.narrative"
+        },
+        "assumptions": [
+          {
+            "text": "H2 FY27 EBITDA per tonne at or above INR 5,000, the top of management's range.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "scn.bull.a.1"
+          },
+          {
+            "text": "Debt falls to near the FY26 level of about INR 6,872 crore by Mar 2027.",
+            "source_ids": [
+              "cc_q2fy27",
+              "news_pres_q2"
+            ],
+            "tag": "estimate",
+            "period": "31 Mar 2027",
+            "as_of": "2026-12-27",
+            "id": "scn.bull.a.2"
+          },
+          {
+            "text": "Phase 1 phosphoric acid capacity commissioned in Q1 FY28.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "Q1 FY28",
+            "as_of": "2026-12-27",
+            "id": "scn.bull.a.3"
+          }
+        ]
+      },
+      "base": {
+        "narrative": {
+          "text": "Illustrative: margins sit within management's range, volumes recover with Rabi, and debt eases but stays above FY26.",
+          "source_ids": [
+            "cc_q2fy27"
+          ],
+          "tag": "estimate",
+          "period": "FY27",
+          "as_of": "2026-12-27",
+          "id": "scn.base.narrative"
+        },
+        "assumptions": [
+          {
+            "text": "H2 FY27 EBITDA per tonne within INR 4,500-5,000.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "scn.base.a.1"
+          },
+          {
+            "text": "Rabi NBS rates approved on 11 Nov 2026 apply for the rest of FY27.",
+            "source_ids": [
+              "gov_nbs_rabi27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "scn.base.a.2"
+          },
+          {
+            "text": "Subsidy collection stays near the 60-70 days management cited.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "scn.base.a.3"
+          }
+        ]
+      },
+      "bear": {
+        "narrative": {
+          "text": "Illustrative: input costs rise again or subsidies slow, keeping margins near Q2 FY27 levels and debt high.",
+          "source_ids": [
+            "cc_q2fy27",
+            "news_pres_q2"
+          ],
+          "tag": "estimate",
+          "period": "FY27",
+          "as_of": "2026-12-27",
+          "id": "scn.bear.narrative"
+        },
+        "assumptions": [
+          {
+            "text": "EBITDA per tonne stays near Q2 FY27's about INR 4,250.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "H2 FY27",
+            "as_of": "2026-12-27",
+            "id": "scn.bear.a.1"
+          },
+          {
+            "text": "Net debt stays near the Sep 2026 level of about INR 9,366 crore.",
+            "source_ids": [
+              "news_pres_q2"
+            ],
+            "tag": "estimate",
+            "period": "31 Mar 2027",
+            "as_of": "2026-12-27",
+            "id": "scn.bear.a.2"
+          },
+          {
+            "text": "High channel stock slows Rabi sales.",
+            "source_ids": [
+              "cc_q2fy27"
+            ],
+            "tag": "estimate",
+            "period": "Rabi 2026-27",
+            "as_of": "2026-12-27",
+            "id": "scn.bear.a.3"
+          }
+        ]
+      }
+    }
+  },
+  "charts": {
+    "revenue": [
+      {
+        "period": "Q2 FY24",
+        "value": 3683,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q3 FY24",
+        "value": 2595,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q4 FY24",
+        "value": 2243,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q1 FY25",
+        "value": 2377,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q2 FY25",
+        "value": 4619,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q3 FY25",
+        "value": 4990,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q4 FY25",
+        "value": 4194,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q1 FY26",
+        "value": 4504,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q2 FY26",
+        "value": 6872,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q3 FY26",
+        "value": 5749,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q4 FY26",
+        "value": 4702,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q1 FY27",
+        "value": 6124,
+        "unit": "INR crore"
+      },
+      {
+        "period": "Q2 FY27",
+        "value": 7364,
+        "unit": "INR crore"
+      }
+    ],
+    "margins_operating": [
+      {
+        "period": "Q2 FY24",
+        "ebitda_margin": 7.0,
+        "pat_margin": 2.4
+      },
+      {
+        "period": "Q3 FY24",
+        "ebitda_margin": 10.9,
+        "pat_margin": 4.2
+      },
+      {
+        "period": "Q4 FY24",
+        "ebitda_margin": 6.6,
+        "pat_margin": 1.0
+      },
+      {
+        "period": "Q1 FY25",
+        "ebitda_margin": 6.1,
+        "pat_margin": 0.2
+      },
+      {
+        "period": "Q2 FY25",
+        "ebitda_margin": 11.0,
+        "pat_margin": 5.5
+      },
+      {
+        "period": "Q3 FY25",
+        "ebitda_margin": 8.8,
+        "pat_margin": 4.2
+      },
+      {
+        "period": "Q4 FY25",
+        "ebitda_margin": 9.1,
+        "pat_margin": 4.1
+      },
+      {
+        "period": "Q1 FY26",
+        "ebitda_margin": 12.9,
+        "pat_margin": 7.0
+      },
+      {
+        "period": "Q2 FY26",
+        "ebitda_margin": 9.6,
+        "pat_margin": 5.0
+      },
+      {
+        "period": "Q3 FY26",
+        "ebitda_margin": 8.2,
+        "pat_margin": 3.2
+      },
+      {
+        "period": "Q4 FY26",
+        "ebitda_margin": 9.4,
+        "pat_margin": 3.3
+      },
+      {
+        "period": "Q1 FY27",
+        "ebitda_margin": 11.8,
+        "pat_margin": 6.4
+      },
+      {
+        "period": "Q2 FY27",
+        "ebitda_margin": 5.6,
+        "pat_margin": 1.6
+      }
+    ],
+    "margins_bank": [],
+    "shareholding": [
+      {
+        "period": "Dec 2023",
+        "promoter": 56.08,
+        "fii": 5.08,
+        "dii": 22.02,
+        "public": 16.81,
+        "other": 0.01
+      },
+      {
+        "period": "Mar 2024",
+        "promoter": 56.08,
+        "fii": 1.63,
+        "dii": 24.6,
+        "public": 17.69,
+        "other": -0.0
+      },
+      {
+        "period": "Jun 2024",
+        "promoter": 56.08,
+        "fii": 1.9,
+        "dii": 26.83,
+        "public": 15.18,
+        "other": 0.01
+      },
+      {
+        "period": "Sep 2024",
+        "promoter": 56.08,
+        "fii": 2.05,
+        "dii": 27.09,
+        "public": 14.79,
+        "other": -0.01
+      },
+      {
+        "period": "Dec 2024",
+        "promoter": 56.05,
+        "fii": 5.4,
+        "dii": 25.54,
+        "public": 13.01,
+        "other": 0.0
+      },
+      {
+        "period": "Mar 2025",
+        "promoter": 56.05,
+        "fii": 7.17,
+        "dii": 24.44,
+        "public": 12.33,
+        "other": 0.01
+      },
+      {
+        "period": "Jun 2025",
+        "promoter": 56.04,
+        "fii": 13.97,
+        "dii": 18.18,
+        "public": 11.82,
+        "other": -0.01
+      },
+      {
+        "period": "Sep 2025",
+        "promoter": 57.2,
+        "fii": 15.01,
+        "dii": 14.56,
+        "public": 13.21,
+        "other": 0.02
+      },
+      {
+        "period": "Dec 2025",
+        "promoter": 57.7,
+        "fii": 11.43,
+        "dii": 13.25,
+        "public": 17.52,
+        "other": 0.1
+      },
+      {
+        "period": "Mar 2026",
+        "promoter": 57.79,
+        "fii": 8.36,
+        "dii": 15.49,
+        "public": 18.25,
+        "other": 0.11
+      },
+      {
+        "period": "Jun 2026",
+        "promoter": 57.86,
+        "fii": 5.1,
+        "dii": 18.07,
+        "public": 18.85,
+        "other": 0.12
+      },
+      {
+        "period": "Sep 2026",
+        "promoter": 57.85,
+        "fii": 4.79,
+        "dii": 20.25,
+        "public": 16.99,
+        "other": 0.12
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "Q2 FY27 PAT",
+      "used": {
+        "value": 121.01,
+        "source_id": "news_fpj"
+      },
+      "ignored": [
+        {
+          "value": 122,
+          "source_id": "cc_q2fy27"
+        }
+      ],
+      "reason": "Exact results-table figure outranks the rounded spoken figure (v1.1 rule)."
+    },
+    {
+      "field": "Q2 FY27 EBITDA",
+      "used": {
+        "value": 431,
+        "source_id": "cc_q2fy27"
+      },
+      "ignored": [
+        {
+          "value": 413,
+          "source_id": "agg_screener"
+        },
+        {
+          "value": 413.45,
+          "source_id": "news_icn"
+        }
+      ],
+      "reason": "Basis difference, not an error: company EBITDA includes about INR 18 crore other income. Both shown with labels."
+    },
+    {
+      "field": "Q2 FY27 basic EPS",
+      "used": {
+        "value": 1.16,
+        "source_id": "news_fpj"
+      },
+      "ignored": [
+        {
+          "value": 1.17,
+          "source_id": "agg_screener"
+        }
+      ],
+      "reason": "Reported results figure outranks aggregator."
+    },
+    {
+      "field": "Borrowings at 30 Sep 2026",
+      "used": {
+        "value": 9847.2,
+        "source_id": "news_pres_q2"
+      },
+      "ignored": [
+        {
+          "value": 9879,
+          "source_id": "agg_screener"
+        }
+      ],
+      "reason": "Company presentation (via news summary) outranks aggregator; gap may be lease liabilities (unverified)."
+    },
+    {
+      "field": "FY26 ROE / ROCE",
+      "used": {
+        "value": "15.75% / 13.60%",
+        "source_id": "ar26"
+      },
+      "ignored": [
+        {
+          "value": "16.2% / 15.4%",
+          "source_id": "agg_screener"
+        }
+      ],
+      "reason": "Annual report outranks aggregator; aggregator uses its own basis."
+    },
+    {
+      "field": "Installed fertiliser capacity",
+      "used": {
+        "value": "3.7 MMTPA",
+        "source_id": "ar26"
+      },
+      "ignored": [
+        {
+          "value": "3.9 MMTPA",
+          "source_id": "ar26"
+        }
+      ],
+      "reason": "Annual report text says 3.9 but its own plant table sums to 3.7, matching pres_q1fy27 and icra_jan26."
+    },
+    {
+      "field": "Phosphoric acid target capacity",
+      "used": {
+        "value": "1.0 MMTPA after Phase 2",
+        "source_id": "cc_q2fy27"
+      },
+      "ignored": [
+        {
+          "value": "1.2 MMTPA by FY2028",
+          "source_id": "icra_jan26"
+        }
+      ],
+      "reason": "Concall and presentation outrank the rating report."
+    },
+    {
+      "field": "Expansion capex",
+      "used": {
+        "value": "about INR 3,600 crore programme",
+        "source_id": "ar26"
+      },
+      "ignored": [
+        {
+          "value": "about INR 4,000-4,700 crore through 2029",
+          "source_id": "cc_q2fy27"
+        }
+      ],
+      "reason": "Annual report outranks concall; transcript wording on this point is unclear."
+    },
+    {
+      "field": "FY26 EPS",
+      "used": {
+        "value": 9.61,
+        "source_id": "ar26"
+      },
+      "ignored": [
+        {
+          "value": 9.6,
+          "source_id": "agg_screener"
+        }
+      ],
+      "reason": "Annual report outranks aggregator."
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Promoter pledge level",
+      "searched": [
+        "ar26",
+        "icra_jan26",
+        "agg_screener",
+        "cc_q2fy27"
+      ]
+    },
+    {
+      "item": "OCP and Zuari/Adventz individual stakes in the promoter",
+      "searched": [
+        "ar26",
+        "icra_jan26"
+      ]
+    },
+    {
+      "item": "Per-kg N, P, K, S NBS rates for Rabi 2026-27",
+      "searched": [
+        "gov_nbs_rabi27",
+        "news_agro",
+        "news_drishti"
+      ]
+    },
+    {
+      "item": "National market share",
+      "searched": [
+        "ar26",
+        "icra_jan26",
+        "cc_q2fy27"
+      ]
+    },
+    {
+      "item": "Named competitors with capacities or shares",
+      "searched": [
+        "ar26",
+        "icra_jan26",
+        "cc_q2fy27"
+      ]
+    },
+    {
+      "item": "Raw-material import share by input",
+      "searched": [
+        "ar26",
+        "pres_q1fy27",
+        "cc_q2fy27"
+      ]
+    },
+    {
+      "item": "H1 FY27 cash flow statement and 30 Sep 2026 balance sheet line items",
+      "searched": [
+        "news_fpj",
+        "agg_sovrenn",
+        "agg_screener",
+        "BSE results PDF (refused)"
+      ]
+    },
+    {
+      "item": "Q2 FY27 investor presentation itself",
+      "searched": [
+        "NSE archive search",
+        "company website search",
+        "web search"
+      ]
+    }
+  ],
+  "access_log": [
+    {
+      "place": "NSE quote and bhavcopy connectors",
+      "result": "Worked: last close, 52-week range, corporate actions (only INR 1.50 dividend, ex 4 Sep 2026)."
+    },
+    {
+      "place": "NSE archive via web reader",
+      "result": "Worked: FY26 annual report, Q1 FY27 investor presentation. Q2 FY27 presentation and results filing not found in search."
+    },
+    {
+      "place": "Company website via web reader",
+      "result": "Worked: Q2 FY27 concall transcript. Q2 FY27 presentation not found."
+    },
+    {
+      "place": "BSE results PDF for Q2 FY27 and BSE annual report link",
+      "result": "Refused by the site."
+    },
+    {
+      "place": "Direct downloads (curl) from NSE, BSE and company site",
+      "result": "Refused by this environment's network."
+    },
+    {
+      "place": "Free Press Journal results report",
+      "result": "Worked: exact Q2 FY27 and H1 FY27 figures from the 29 Oct 2026 results."
+    },
+    {
+      "place": "Screener.in and Sovrenn",
+      "result": "Worked: one page each, read only."
+    },
+    {
+      "place": "ICRA, PM India, news sites",
+      "result": "Worked."
+    }
+  ],
+  "sources": [
+    {
+      "id": "mkt",
+      "type": "market_data",
+      "title": "NSE last close for PARADEEP, 24 Dec 2026 (cm-market quote feed and Nseindia bhavcopy connector): price, change, 52-week high/low, volume. Feed has no P/E, EPS or market cap.",
+      "url": null,
+      "publish_date": "2026-12-24"
+    },
+    {
+      "id": "ar26",
+      "type": "filing",
+      "title": "Paradeep Phosphates Annual Report FY2025-26 (NSE archive)",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30583_PARADEEP_2025_2026_A_16533367_25082026130051.pdf",
+      "publish_date": "2026-08-25"
+    },
+    {
+      "id": "cc_q2fy27",
+      "type": "concall",
+      "title": "Q2 FY27 earnings call transcript (call held 3 Nov 2026)",
+      "url": "https://www.paradeepphosphates.com/uploads/content/transcriptq2fy27.pdf",
+      "publish_date": "2026-11-03"
+    },
+    {
+      "id": "pres_q1fy27",
+      "type": "presentation",
+      "title": "Investor presentation Q1 FY27 (NSE filing)",
+      "url": "https://nsearchives.nseindia.com/corporate/PPLTD_30072026165642_InvestorPresentation30072026.pdf",
+      "publish_date": "2026-07-30"
+    },
+    {
+      "id": "news_fpj",
+      "type": "news",
+      "title": "Free Press Journal: Q2 results, net profit falls 65% to Rs 121 crore (reports the 29 Oct 2026 results table)",
+      "url": "https://www.freepressjournal.in/business/paradeep-phosphates-q2-results-net-profit-falls-65-to-121-crore-despite-7-revenue-growth",
+      "publish_date": "2026-10-29"
+    },
+    {
+      "id": "news_pres_q2",
+      "type": "news",
+      "title": "Multibagg: summary of the Q2 FY27 investor presentation (volumes, production, debt)",
+      "url": "https://www.multibagg.ai/market-pulse/articles/paradeep-phosphates-limited-q2-margin-ppt-cmvzlafsk002t2vpefbp0vz6i",
+      "publish_date": "2026-11-02"
+    },
+    {
+      "id": "news_icn",
+      "type": "news",
+      "title": "Indian Chemical News: Paradeep Phosphates Q2 FY27 PAT drops 64.61% to Rs 121.01 Cr",
+      "url": "https://www.indianchemicalnews.com/fertilizer/paradeep-phosphates-q2-fy27-pat-drops-6461-to-rs-12101-cr-32493",
+      "publish_date": "2026-11-02"
+    },
+    {
+      "id": "agg_screener",
+      "type": "aggregator",
+      "title": "Screener.in consolidated page: quarterly, annual, balance sheet, cash flow, ratios, shareholding to Sep 2026. Read 27 Dec 2026.",
+      "url": "https://screener.in/company/PARADEEP/consolidated",
+      "publish_date": "2026-12-27"
+    },
+    {
+      "id": "agg_sovrenn",
+      "type": "aggregator",
+      "title": "Sovrenn results page: condensed consolidated quarterly table to Sep 2026. Read 27 Dec 2026.",
+      "url": "https://www.sovrenn.com/financial-results/paradeep-phosphates",
+      "publish_date": "2026-12-27"
+    },
+    {
+      "id": "icra_jan26",
+      "type": "rating_report",
+      "title": "ICRA rating rationale (revised), Paradeep Phosphates",
+      "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140512",
+      "publish_date": "2026-01-27"
+    },
+    {
+      "id": "gov_nbs_rabi27",
+      "type": "government",
+      "title": "PM India: Cabinet approves Nutrient Based Subsidy rates for Rabi 2026-27",
+      "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-nutrient-based-subsidy-nbs-rates-for-rabi-2026-27/",
+      "publish_date": "2026-11-11"
+    },
+    {
+      "id": "news_agro",
+      "type": "news",
+      "title": "AgroSpectrum: Cabinet approves Rs 62,370 crore P&K subsidy for Rabi 2026-27, keeps DAP price unchanged",
+      "url": "https://agrospectrumindia.com/index.php/news/40/35135/cabinet-approves-rs-62370-crore-pk-fertiliser-subsidy-for-rabi-202627-keeps-dap-price-unchanged.html",
+      "publish_date": "2026-11-12"
+    },
+    {
+      "id": "news_drishti",
+      "type": "news",
+      "title": "Drishti IAS: Nutrient Based Subsidy scheme Rabi 2026-27 (sulphur package, DAP fixed price)",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/nutrient-based-subsidy-nbs-scheme-rabi-2026-27",
+      "publish_date": "2026-11-14"
+    },
+    {
+      "id": "news_5paisa",
+      "type": "news",
+      "title": "5paisa: Stocks seeing unusual price and volume activity, 14 December 2026",
+      "url": "https://www.5paisa.com/blog/stocks-seeing-unusual-price-and-volume-activity-14-december-2026",
+      "publish_date": "2026-12-14"
+    }
+  ],
+  "stale_warning": [
+    "icra_jan26: published 27 Jan 2026 (11 months before as_of) but its financial table ends at H1 FY26 (30 Sep 2025), more than 12 months before as_of. Used only for rating and qualitative points."
+  ],
+  "disclaimer": "Educational research only. Not investment advice. Scenarios are illustrative, not predictions."
+}

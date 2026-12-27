@@ -1,0 +1,1430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "prompt_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "company": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "ticker": {
+          "type": "string"
+        },
+        "sector": {
+          "type": "string"
+        },
+        "as_of": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": [
+        "name",
+        "ticker",
+        "sector",
+        "as_of"
+      ]
+    },
+    "market_data": {
+      "type": "object",
+      "properties": {
+        "price": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "market_cap_cr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pe": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "year_high": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "year_low": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "change_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "currency": {
+          "type": "string"
+        },
+        "as_of": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "price_basis": {
+          "type": "string",
+          "enum": [
+            "last close",
+            "live"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tag": {
+          "type": "string",
+          "enum": [
+            "from_filing",
+            "from_news",
+            "from_aggregator",
+            "estimate",
+            "not_verified",
+            "data_not_available"
+          ]
+        },
+        "notes": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "tag": {
+                "type": "string",
+                "enum": [
+                  "from_filing",
+                  "from_news",
+                  "from_aggregator",
+                  "estimate",
+                  "not_verified",
+                  "data_not_available"
+                ]
+              },
+              "period": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "as_of": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source_ids",
+              "tag",
+              "period",
+              "as_of"
+            ]
+          }
+        }
+      },
+      "required": [
+        "price",
+        "market_cap_cr",
+        "pe",
+        "year_high",
+        "year_low",
+        "change_pct",
+        "currency",
+        "as_of",
+        "source_ids",
+        "tag"
+      ]
+    },
+    "valuation": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "price": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "eps_ttm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "eps_basis": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "consolidated basic",
+                    "standalone basic"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pe": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "shares_cr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "market_cap_cr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "book_value_cr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "pb": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "as_of": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "tag": {
+              "type": "string",
+              "enum": [
+                "from_filing",
+                "from_news",
+                "from_aggregator",
+                "estimate",
+                "not_verified",
+                "data_not_available"
+              ]
+            }
+          },
+          "required": [
+            "price",
+            "eps_ttm",
+            "eps_basis",
+            "pe",
+            "shares_cr",
+            "market_cap_cr",
+            "book_value_cr",
+            "pb",
+            "as_of",
+            "source_ids",
+            "tag"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "one_line_thesis": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "tag": {
+              "type": "string",
+              "enum": [
+                "from_filing",
+                "from_news",
+                "from_aggregator",
+                "estimate",
+                "not_verified",
+                "data_not_available"
+              ]
+            },
+            "period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "as_of": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "source_ids",
+            "tag",
+            "period",
+            "as_of"
+          ]
+        },
+        "key_numbers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string"
+              },
+              "period": {
+                "type": "string"
+              },
+              "tag": {
+                "type": "string",
+                "enum": [
+                  "from_filing",
+                  "from_news",
+                  "from_aggregator",
+                  "estimate",
+                  "not_verified",
+                  "data_not_available"
+                ]
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "highlight": {
+                "default": false,
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "value",
+              "unit",
+              "period",
+              "tag",
+              "source_ids"
+            ]
+          }
+        },
+        "top_risks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "tag": {
+                "type": "string",
+                "enum": [
+                  "from_filing",
+                  "from_news",
+                  "from_aggregator",
+                  "estimate",
+                  "not_verified",
+                  "data_not_available"
+                ]
+              },
+              "period": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "as_of": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source_ids",
+              "tag",
+              "period",
+              "as_of"
+            ]
+          }
+        },
+        "what_would_change_the_thesis": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "tag": {
+                "type": "string",
+                "enum": [
+                  "from_filing",
+                  "from_news",
+                  "from_aggregator",
+                  "estimate",
+                  "not_verified",
+                  "data_not_available"
+                ]
+              },
+              "period": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "as_of": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source_ids",
+              "tag",
+              "period",
+              "as_of"
+            ]
+          }
+        }
+      },
+      "required": [
+        "one_line_thesis",
+        "key_numbers",
+        "top_risks",
+        "what_would_change_the_thesis"
+      ]
+    },
+    "sections": {
+      "type": "object",
+      "properties": {
+        "financials": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "tag": {
+                  "type": "string",
+                  "enum": [
+                    "from_filing",
+                    "from_news",
+                    "from_aggregator",
+                    "estimate",
+                    "not_verified",
+                    "data_not_available"
+                  ]
+                },
+                "period": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "as_of": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              },
+              "required": [
+                "id",
+                "text",
+                "source_ids",
+                "tag",
+                "period",
+                "as_of"
+              ]
+            }
+          }
+        },
+        "business_story": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "tag": {
+                  "type": "string",
+                  "enum": [
+                    "from_filing",
+                    "from_news",
+                    "from_aggregator",
+                    "estimate",
+                    "not_verified",
+                    "data_not_available"
+                  ]
+                },
+                "period": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "as_of": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              },
+              "required": [
+                "id",
+                "text",
+                "source_ids",
+                "tag",
+                "period",
+                "as_of"
+              ]
+            }
+          }
+        },
+        "catalysts_and_risks": {
+          "type": "object",
+          "properties": {
+            "catalysts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "claim": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "tag": {
+                        "type": "string",
+                        "enum": [
+                          "from_filing",
+                          "from_news",
+                          "from_aggregator",
+                          "estimate",
+                          "not_verified",
+                          "data_not_available"
+                        ]
+                      },
+                      "period": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "as_of": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "source_ids",
+                      "tag",
+                      "period",
+                      "as_of"
+                    ]
+                  },
+                  "timeline": {
+                    "type": "string"
+                  },
+                  "impact": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  }
+                },
+                "required": [
+                  "claim",
+                  "timeline",
+                  "impact"
+                ]
+              }
+            },
+            "risks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "claim": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "tag": {
+                        "type": "string",
+                        "enum": [
+                          "from_filing",
+                          "from_news",
+                          "from_aggregator",
+                          "estimate",
+                          "not_verified",
+                          "data_not_available"
+                        ]
+                      },
+                      "period": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "as_of": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "source_ids",
+                      "tag",
+                      "period",
+                      "as_of"
+                    ]
+                  },
+                  "likelihood": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  },
+                  "impact": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  }
+                },
+                "required": [
+                  "claim",
+                  "likelihood",
+                  "impact"
+                ]
+              }
+            }
+          },
+          "required": [
+            "catalysts",
+            "risks"
+          ]
+        },
+        "scenarios": {
+          "type": "object",
+          "properties": {
+            "bull": {
+              "type": "object",
+              "properties": {
+                "narrative": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "source_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "tag": {
+                      "type": "string",
+                      "enum": [
+                        "from_filing",
+                        "from_news",
+                        "from_aggregator",
+                        "estimate",
+                        "not_verified",
+                        "data_not_available"
+                      ]
+                    },
+                    "period": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "as_of": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "text",
+                    "source_ids",
+                    "tag",
+                    "period",
+                    "as_of"
+                  ]
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "tag": {
+                        "type": "string",
+                        "enum": [
+                          "from_filing",
+                          "from_news",
+                          "from_aggregator",
+                          "estimate",
+                          "not_verified",
+                          "data_not_available"
+                        ]
+                      },
+                      "period": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "as_of": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "source_ids",
+                      "tag",
+                      "period",
+                      "as_of"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "narrative",
+                "assumptions"
+              ]
+            },
+            "base": {
+              "type": "object",
+              "properties": {
+                "narrative": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "source_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "tag": {
+                      "type": "string",
+                      "enum": [
+                        "from_filing",
+                        "from_news",
+                        "from_aggregator",
+                        "estimate",
+                        "not_verified",
+                        "data_not_available"
+                      ]
+                    },
+                    "period": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "as_of": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "text",
+                    "source_ids",
+                    "tag",
+                    "period",
+                    "as_of"
+                  ]
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "tag": {
+                        "type": "string",
+                        "enum": [
+                          "from_filing",
+                          "from_news",
+                          "from_aggregator",
+                          "estimate",
+                          "not_verified",
+                          "data_not_available"
+                        ]
+                      },
+                      "period": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "as_of": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "source_ids",
+                      "tag",
+                      "period",
+                      "as_of"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "narrative",
+                "assumptions"
+              ]
+            },
+            "bear": {
+              "type": "object",
+              "properties": {
+                "narrative": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "source_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "tag": {
+                      "type": "string",
+                      "enum": [
+                        "from_filing",
+                        "from_news",
+                        "from_aggregator",
+                        "estimate",
+                        "not_verified",
+                        "data_not_available"
+                      ]
+                    },
+                    "period": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "as_of": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "text",
+                    "source_ids",
+                    "tag",
+                    "period",
+                    "as_of"
+                  ]
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "tag": {
+                        "type": "string",
+                        "enum": [
+                          "from_filing",
+                          "from_news",
+                          "from_aggregator",
+                          "estimate",
+                          "not_verified",
+                          "data_not_available"
+                        ]
+                      },
+                      "period": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "as_of": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "source_ids",
+                      "tag",
+                      "period",
+                      "as_of"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "narrative",
+                "assumptions"
+              ]
+            }
+          },
+          "required": [
+            "bull",
+            "base",
+            "bear"
+          ]
+        }
+      },
+      "required": [
+        "financials",
+        "business_story",
+        "catalysts_and_risks",
+        "scenarios"
+      ]
+    },
+    "charts": {
+      "default": {
+        "revenue": [],
+        "margins_operating": [],
+        "margins_bank": [],
+        "shareholding": []
+      },
+      "type": "object",
+      "properties": {
+        "revenue": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "period",
+              "value"
+            ]
+          }
+        },
+        "margins_operating": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "ebitda_margin": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "pat_margin": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "period",
+              "ebitda_margin",
+              "pat_margin"
+            ]
+          }
+        },
+        "margins_bank": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "nim_assets": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "nim_earning_assets": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "period",
+              "nim_assets",
+              "nim_earning_assets"
+            ]
+          }
+        },
+        "shareholding": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "promoter": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fii": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "dii": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "public": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "other": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "period",
+              "promoter",
+              "fii",
+              "dii",
+              "public"
+            ]
+          }
+        }
+      }
+    },
+    "conflicts": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "used": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": [
+                  "number",
+                  "string",
+                  "null"
+                ]
+              },
+              "source_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value",
+              "source_id"
+            ]
+          },
+          "ignored": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value",
+                "source_id"
+              ]
+            }
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "field",
+          "used",
+          "ignored",
+          "reason"
+        ]
+      }
+    },
+    "data_gaps": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "searched": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "item",
+          "searched"
+        ]
+      }
+    },
+    "access_log": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "place": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "place",
+          "result"
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "filing",
+              "presentation",
+              "concall",
+              "news",
+              "government",
+              "industry_report",
+              "rating_report",
+              "broker_report",
+              "aggregator",
+              "market_data",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publish_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "title",
+          "url",
+          "publish_date"
+        ]
+      }
+    },
+    "stale_warning": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disclaimer": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "company",
+    "market_data",
+    "summary",
+    "sections",
+    "sources",
+    "disclaimer"
+  ]
+}
