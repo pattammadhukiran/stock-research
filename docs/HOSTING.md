@@ -20,8 +20,11 @@ Free GitHub Pages works only on a public repository. That makes the source code 
 the reports readable by anyone, and the site has no login.
 1. Repo Settings -> General -> Danger zone -> Change visibility -> Public.
 2. Settings -> Pages -> Source: GitHub Actions.
-3. Actions -> "Deploy to GitHub Pages" -> Run workflow.
+3. Actions -> "Deploy to GitHub Pages" -> Run workflow (after that, every push to
+   main redeploys on its own).
    Site: https://pattammadhukiran.github.io/stock-research/
+
+Status (31 Dec 2026): live on GitHub Pages; repo is public.
 
 Before making reports public, check SEBI's research analyst rules, since the site
 would publish research on listed stocks to anyone.

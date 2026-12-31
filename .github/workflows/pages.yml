@@ -1,9 +1,11 @@
-# Publishes dist/ to GitHub Pages. It runs only when started by hand (Actions tab ->
-# "Deploy to GitHub Pages" -> Run workflow), and only works once Pages is switched on
-# with Source = GitHub Actions. On a free GitHub plan that needs a PUBLIC repository,
-# and a public site shows every bundled report to anyone. See docs/HOSTING.md.
+# Publishes dist/ to GitHub Pages on every push to main, or by hand (Actions tab ->
+# "Deploy to GitHub Pages" -> Run workflow). Needs Settings -> Pages -> Source =
+# GitHub Actions. The site is public: every bundled report is readable by anyone.
+# See docs/HOSTING.md.
 name: Deploy to GitHub Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
